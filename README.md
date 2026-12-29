@@ -1,3 +1,5 @@
+<a href="https://weond.com"><img align="right" src="https://weond.com/brand/badge/runs-on-weond-dark.svg" alt="Runs on Weond"></a>
+
 # Omnark Engine
 
 Omnark Engine is a Windows container management process written in C++. It creates a dedicated WSL Containers SDK session and exposes a user-restricted local named pipe for container creation, inspection, start, stop, and removal. A separate HTTP named pipe implements an **incomplete** subset of the Docker Engine API. Unsupported endpoints return HTTP 501.
